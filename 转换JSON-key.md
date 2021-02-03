@@ -1,0 +1,1 @@
+## 复写方法  JSONParse.convertJSONKey，可以对JSON key进行映射转换;提取的标签同样需要用转换后的key。
